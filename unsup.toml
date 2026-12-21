@@ -1,0 +1,23 @@
+[flavor_groups.map_system]
+name = "Map System"
+description = "Choose your preferred map system."
+side = "client"
+
+[[flavor_groups.map_system.choices]]
+id = "xaero_maps"
+name = "Xaero's Maps"
+description = "Xaero's Minimap and World Map."
+
+[[flavor_groups.map_system.choices]]
+id = "moddonia_map"
+name = "Moddonia Map"
+description = "Custom Moddonia map with town borders."
+
+[metafile.xaeros-minimap]
+flavors = ["xaero_maps"]
+
+[metafile.xaeros-world-map]
+flavors = ["xaero_maps"]
+
+[metafile.minimap]
+flavors = ["moddonia_map"]

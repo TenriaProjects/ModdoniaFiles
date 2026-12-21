@@ -1433,8 +1433,9 @@ file = "kubejs/client_scripts/keybinds.js"
 hash = "91772283d8a5b679f01f00a482b30c63d767ab18a37185ee58b8b6a233d1929e"
 
 [[files]]
-file = "kubejs/client_scripts/minimap.js"
-hash = "5e2c78aa0fd2b0d3d9dfb570fcf6d1fd868c2fcfc18099ccf02bc7e4e357e5a1"
+file = "kubejs/client_scripts/minimap.pw.toml"
+hash = "b15f08fd436c29aa019c155ac26bd7898a7043c1027feae65290ec0db4627c7c"
+metafile = true
 
 [[files]]
 file = "kubejs/client_scripts/necromancy_display.js"
@@ -2308,10 +2309,14 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "70e12b988f0efd4df56597d3f37fe37608584b876ff3e713e4f5d966a37a4a25"
+hash = "ce32d8f683bfa4d46fc4e90474d674cfeac1401d14cd6ab25140ce0815c816f1"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
+hash = "414cc441659711b590c8ac6541c8f7ba8a8259e1eff482b9b44741e0d310431f"
 metafile = true
+
+[[files]]
+file = "unsup.toml"
+hash = "fc2e5d0713fe76c42cb0df6e58867c17713fa5dea24b15ec2b62d204ad9684f7"

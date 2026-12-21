@@ -1,0 +1,13 @@
+name = "Moddonia Map"
+filename = "minimap.js"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/TenriaProjects/ModdoniaFiles/refs/heads/main/downloads/minimap.js"
+hash-format = "sha256"
+hash = "5e2c78aa0fd2b0d3d9dfb570fcf6d1fd868c2fcfc18099ccf02bc7e4e357e5a1"
+mode = "url"
+
+[option]
+optional = true
+default = false
