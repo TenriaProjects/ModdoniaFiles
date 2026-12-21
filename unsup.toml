@@ -11,7 +11,7 @@ description = "Xaero's Minimap and World Map."
 [[flavor_groups.map_system.choices]]
 id = "moddonia_map"
 name = "Moddonia Map"
-description = "Custom Moddonia map with town borders."
+description = "The Custom Moddonia World Map."
 
 [metafile.xaeros-minimap]
 flavors = ["xaero_maps"]
