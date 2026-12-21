@@ -1,0 +1,13 @@
+name = "Command Block UI Overhaul"
+filename = "commandblockuioverhaul-1.1.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6273abd9b45ca099e23abd5234cb59ffb5bc474b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9082954
+project-id = 1431047

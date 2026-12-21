@@ -1,0 +1,13 @@
+name = "PlayerRevive"
+filename = "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6e7b29151996c3302751636fc4a42e4661c57b21"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9790494
+project-id = 266890

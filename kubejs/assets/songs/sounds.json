@@ -1,0 +1,446 @@
+{
+  "beacon.teleport": {
+    "subtitle": "Beacon Teleport",
+    "sounds": [
+      {
+        "name": "songs:teleporter/beacon_teleporter",
+        "volume": 1,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "beacon.teleport.other": {
+    "subtitle": "Beacon Teleport",
+    "sounds": [
+      {
+        "name": "songs:teleporter/beacon-teleport-other",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.selection": {
+    "subtitle": "Song selection",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggressium_selection",
+        "volume": 1,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilium.selection": {
+    "subtitle": "Song selection",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobilium_selection",
+        "volume": 1,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "supporium.selection": {
+    "subtitle": "Song selection",
+    "sounds": [
+      {
+        "name": "songs:sfx/supporium_selection",
+        "volume": 1,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.selection": {
+    "subtitle": "Song selection",
+    "sounds": [
+      {
+        "name": "songs:sfx/protisium_selection",
+        "volume": 1,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobiliflash.fullexec": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobiliflash-sound-full",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobiliwings": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobiliwings",
+        "volume": 1.0,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilibounce.activation": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobilibounce.1",
+        "volume": 1.0,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilibounce.2": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobilibounce.2",
+        "volume": 1.0,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilibounce.3": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobilibounce.3",
+        "volume": 1.0,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilibounce.4": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobilibounce.4",
+        "volume": 1.0,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.activation": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggressium-activate",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggrobeam.full": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggrobeam-full",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggrovortex.start": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggrovortex_start",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggrosphere.loop": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggrosphere-loop",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggrosphere.end": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggrosphere-end",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.armorlockactivation": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/armor-lock-activation",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.armorlockbreak": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/armor-lock-breaking",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.armshield": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/armor-lock-activation",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "supporium.usage": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/supporium-usage",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.aggroquake": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggroquake",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.aggroblast": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggroblast",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.aggroshock": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggroshock",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "supporium.supporispike": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/rocks-mover",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.shieldwallfull": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/shield-wall",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "protisium.shieldwallimpact": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/shield-wall-impacts",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.2": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggressium2",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "mobilium.mobiliburst": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/mobiliburst",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.spikestaffimpact": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/spikes-staff-impact",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "aggressium.aggrostorm": {
+    "subtitle": "Song activation",
+    "sounds": [
+      {
+        "name": "songs:sfx/aggrostorm",
+        "volume": 0.35,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword1": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword1",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword2": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword2",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword3": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword3",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword4": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword4",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword5": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword5",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  },
+  "sword6": {
+    "subtitle": "Swords clashing",
+    "sounds": [
+      {
+        "name": "songs:sfx/sword6",
+        "volume": 0.5,
+        "pitch": 1,
+        "stream": true,
+        "preload": true
+      }
+    ]
+  }
+}
