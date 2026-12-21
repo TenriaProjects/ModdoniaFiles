@@ -1,0 +1,13 @@
+name = "ModdoniaS2"
+author = "VoidicChaos"
+version = "2.4.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "87ee28e614a1460304d814468b32496089b3451f1366687bb341560cf98b9cbc"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
