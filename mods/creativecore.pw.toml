@@ -1,13 +1,18 @@
-name = "CreativeCore"
-filename = "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
-side = "both"
+filename = 'CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar'
+name = 'CreativeCore'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.13.57'
 
 [download]
-hash-format = "sha1"
-hash = "52d236cd4c7756544578e1a1e439f088a0d3837c"
-mode = "metadata:curseforge"
+hash = 'e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar'
 
-[update]
-[update.curseforge]
-file-id = 9949478
-project-id = 257814
+[update.modrinth]
+mod-id = 'OsZiaDHq'
+version = 'LjSfJJpW'

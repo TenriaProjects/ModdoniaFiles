@@ -1,16 +1,25 @@
+filename = 'xaeroworldmap-neoforge-1.21.1-1.47.0.jar'
 name = "Xaero's World Map"
-filename = "xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
-side = "both"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'neoforge-1.21.1-1.47.0'
 
 [download]
-hash-format = "sha1"
-hash = "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f"
-mode = "metadata:curseforge"
+hash = '4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar'
 
-[update]
-[update.curseforge]
-file-id = 9067277
-project-id = 317780
+[update.modrinth]
+mod-id = 'NcUtCpym'
+version = 'SnQ4SoDe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gF3BGWvG'
+type = 'OPTIONAL'
 
 [option]
 optional = true
