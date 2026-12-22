@@ -1054,7 +1054,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "3d14838194a2f9437e00a62639bd369301a9b6f6782d5a8593b739c8a51affea"
+hash = "5849ed5b63bb4f33e28e075c831ce02f593412cd5c9434677ffb7255a2576f07"
 metafile = true
 
 [[files]]
