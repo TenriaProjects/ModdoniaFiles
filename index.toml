@@ -1053,11 +1053,6 @@ hash = "e174050955e22b0b8a35406b96071020c1b5c971b32a00069dd741d68b9a53ce"
 metafile = true
 
 [[files]]
-file = "mods/resourcify.pw.toml"
-hash = "5849ed5b63bb4f33e28e075c831ce02f593412cd5c9434677ffb7255a2576f07"
-metafile = true
-
-[[files]]
 file = "mods/rhino.pw.toml"
 hash = "737e180c55f62915ee3761fdeb5e62c7917c1ce142d957c0509521f46a5f4c85"
 metafile = true
