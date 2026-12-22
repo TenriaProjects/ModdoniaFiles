@@ -1107,11 +1107,6 @@ hash = "eed46697cc31662a9e30a1ddb87d86ff612c1d7bb41b0c71934e668dbaed225c"
 metafile = true
 
 [[files]]
-file = "mods/wwaypoints.pw.toml"
-hash = "61895f41741a579e7f474c6bc448027112ab5a456b0f3a5a1fec78f1dd9f46ca"
-metafile = true
-
-[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "9c77394ef2537e7af838a25b4c35de65dbd84d4e69436855a42f43af645d1d32"
 metafile = true
