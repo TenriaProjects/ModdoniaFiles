@@ -1047,8 +1047,8 @@ hash = "9ce04432f986d095dd607a8e9c66ba393d46f16cc03ba4c91557d41a4e7561a7"
 metafile = true
 
 [[files]]
-file = "mods/punchy.pw.toml"
-hash = "6ba940fc35fed49c21a7937d0f840b475d4d957f38e346b25394d82a32c1a7e1"
+file = "mods/punchy-fpa.pw.toml"
+hash = "0c6ddeecfb1073bef5dd81477f4162928e1a528511a8dc31f4d63d0a36b9a512"
 metafile = true
 
 [[files]]
