@@ -1047,6 +1047,11 @@ hash = "9ce04432f986d095dd607a8e9c66ba393d46f16cc03ba4c91557d41a4e7561a7"
 metafile = true
 
 [[files]]
+file = "mods/punchy.pw.toml"
+hash = "49151df20b86a1949467d72bc26b0220707831ae3ebb28113fb4c44546fe59cd"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "e174050955e22b0b8a35406b96071020c1b5c971b32a00069dd741d68b9a53ce"
 metafile = true
