@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "kubejs/README.txt"
-hash = "c17652670e77a58373c26cc205bf7c7d4c2d4809cbfa987c69f71a63d16b9105"
-
-[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "3603622395da6f86b3cce0dff5f886b1a445238df673403cd1d970d741b47b1f"
 
@@ -1048,7 +1044,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "0c6ddeecfb1073bef5dd81477f4162928e1a528511a8dc31f4d63d0a36b9a512"
+hash = "8f79ab9545a0f35a76317349e326074b1a485ccbb068884761a72bff2aaa5c29"
 metafile = true
 
 [[files]]
@@ -1058,7 +1054,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "b26155cf0a3f9d8ae175df518cacb734c1e3dc6986a57aa6d6b667749e6d5b12"
+hash = "3926259056fdf5d4deea450585cc37e6c0d63b69db1978dd765ec29d5e61257d"
 metafile = true
 
 [[files]]

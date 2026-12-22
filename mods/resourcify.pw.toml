@@ -8,6 +8,11 @@ hash = "a86517c9eb64d2d55208581372f512e628d72e47"
 mode = "metadata:curseforge"
 
 [update]
-[update.curseforge]
-file-id = 10115747
-project-id = 870076
+[update.modrinth]
+mod-id = "RLzHAoZe"
+version = "YbzFFfWg"
+
+[option]
+optional = true
+default = false
+description = "Download Resource Packs Ingame!"

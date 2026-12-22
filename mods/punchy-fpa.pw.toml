@@ -11,3 +11,8 @@ hash = "6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67
 [update.modrinth]
 mod-id = "8aoMKplv"
 version = "UdhuOSin"
+
+[option]
+optional = true
+default = false
+description = "First Person Animations"
