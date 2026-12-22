@@ -1,13 +1,13 @@
 name = "Resourcify"
 filename = "Resourcify-1.21.1-neoforge-1.8.8.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
 hash = "a86517c9eb64d2d55208581372f512e628d72e47"
-mode = "metadata:curseforge"
+mode = "url"
+url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/YbzFFfWg/Resourcify-1.21.1-neoforge-1.8.8.jar"
 
-[update]
 [update.modrinth]
 mod-id = "RLzHAoZe"
 version = "YbzFFfWg"
