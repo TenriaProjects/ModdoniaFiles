@@ -11,3 +11,8 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 10142462
 project-id = 1374153
+
+[option]
+optional = true
+default = false
+description = "Better First Person Animations"
