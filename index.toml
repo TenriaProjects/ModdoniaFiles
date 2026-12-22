@@ -1503,14 +1503,6 @@ hash = "b5a4a3a5d2cb7f66a3d5c889ce004e1061e2fa523c4d5a51576c1074e88420ad"
 metafile = true
 
 [[files]]
-file = "mods/Controlling-neoforge-1.21.1-19.0.7.jar"
-hash = "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef"
-
-[[files]]
-file = "mods/Searchables-neoforge-1.21.1-1.0.2.jar"
-hash = "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68"
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "1b0d73dab03fa3b432542ad65dc94bba4aa3b41e8f8c1cb452276f616aeb09c5"
 metafile = true
@@ -1568,6 +1560,11 @@ metafile = true
 [[files]]
 file = "mods/continuity.pw.toml"
 hash = "5739743faa537c1426ff66c45083d6c16b97f03124a86cfdfcfc93d2af6ef5e6"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
 metafile = true
 
 [[files]]
@@ -1682,7 +1679,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "8c28fca715a3dfa2ced699d67718a4c9c83ad4412b569ed8e1006671f484f710"
+hash = "b5ca04287018a9fbb31602bcc572caa9b52822a8c1ba5bae61a03240b90659d3"
 metafile = true
 
 [[files]]
@@ -1866,6 +1863,11 @@ hash = "b6081f076dab652527e5a3695303fe550e4cae3909b1ab915bc20e397649df49"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "6c0fac550bb053ee2728144a28819835823dcc6d04ad7897750431fe55100e53"
+metafile = true
+
+[[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "61225a899527570eaee2abab1c64f4757231c20f0303b2774e3cde1521801121"
 metafile = true
@@ -1920,5 +1922,15 @@ file = "servers.dat"
 hash = "095a297a71d604dedb81a13222f7b1f4b8dda451626871c144cec7170b4eab43"
 
 [[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "82cf574ebecb53cb7a0e8485c001dc4191bcb03530dc9eb33da9a6556d42e28f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "ef76f054748a5e189f00e51fe34c608552fcb0dad4c378ced9ce1921b11dba3a"
+metafile = true
+
+[[files]]
 file = "unsup.toml"
-hash = "99f40c52b8c0a201e6e78a67e5c761125449cd571b4d7224a5a9c4f1361eb882"
+hash = "bfbbb4c25a569ea19cfad015dff3b497615c91050d9a3282affe78e4e2e17201"

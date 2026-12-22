@@ -21,3 +21,32 @@ flavors = ["xaero_maps"]
 
 [metafile.minimap]
 flavors = ["moddonia_map"]
+
+[flavor_groups.shader_system]
+name = "Shaders"
+description = "Choose your preferred shaders."
+side = "client"
+
+[[flavor_groups.shader_system.choices]]
+id = "no_shaders"
+name = "No Shaders"
+description = "Do not download a shader pack."
+
+[[flavor_groups.shader_system.choices]]
+id = "euphoria_shaders"
+name = "Euphoria Patches"
+description = "Complementary Reimagined r5.8.1 with Euphoria Patches 1.9.3."
+
+[[flavor_groups.shader_system.choices]]
+id = "solas_shaders"
+name = "Solas Shaders"
+description = "Solas Shader V3.10."
+
+[metafile.euphoria-patches]
+flavors = ["euphoria_shaders"]
+
+[metafile.complementary-reimagined]
+flavors = ["euphoria_shaders"]
+
+[metafile.solas-shader]
+flavors = ["solas_shaders"]
