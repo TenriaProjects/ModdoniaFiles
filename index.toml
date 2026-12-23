@@ -818,18 +818,8 @@ hash = "9b7d7a0b1b150c8c58ba85a0dddb2629c21f3c877a4eb641d87fc478205386f0"
 metafile = true
 
 [[files]]
-file = "mods/create-radars.pw.toml"
-hash = "a07c892f9d326407ab1aeca527809c4fc5d10177c114f030b012b062c42b9cba"
-metafile = true
-
-[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "bd3a743197af4a0daff2a3b825a5d66434ab67548c66662869c0fc9caa1cab73"
-metafile = true
-
-[[files]]
-file = "mods/create-stuff-additions.pw.toml"
-hash = "965c18d51170348b50a50fbd0d744883ddd776821a51c3d88602e91482c82cb5"
 metafile = true
 
 [[files]]
