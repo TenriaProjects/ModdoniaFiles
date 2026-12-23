@@ -1,12 +1,12 @@
 name = "ModdoniaS2"
 author = "VoidicChaos"
-version = "2.5.0"
+version = "2.5.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e96fa4e036bacb6cfb3fa426fa610aece3c7a46bf1132fc3f7df7e6fbaea13b7"
+hash = "8b2c0d7f47389e65a54010351c7f824361518873f880c7df19c16a2cde8e1142"
 
 [versions]
 minecraft = "1.21.1"
