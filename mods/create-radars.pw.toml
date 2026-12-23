@@ -2,12 +2,14 @@ name = "Create: Radars"
 filename = "create_radar-5.1.3-1.21.1.jar"
 side = "both"
 
-[download]
-hash-format = "sha1"
-hash = "97223db64a0521016b4e906be02dc919cb60019e"
-mode = "metadata:curseforge"
-
 [update]
-[update.curseforge]
-file-id = 9785701
-project-id = 1152836
+
+[download]
+hash-format = "sha512"
+hash = "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a"
+mode = "url"
+url = "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "BLu2Yqfq"
+version = "ayKJWhGv"

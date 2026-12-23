@@ -764,7 +764,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
+hash = "b2dc46e553ae4ce30a01ff9bfe51a672c2665acb30b327e92464bfabab8df81e"
 metafile = true
 
 [[files]]
@@ -819,7 +819,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "3a27cbefc7390d3a842eb4479a4f3f026a82fcb5f260991c41b8489574202392"
+hash = "a07c892f9d326407ab1aeca527809c4fc5d10177c114f030b012b062c42b9cba"
 metafile = true
 
 [[files]]
@@ -829,7 +829,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stuff-additions.pw.toml"
-hash = "f154f89a421d82fd33270e21617f55ff19e9e5ec9540896321814d9ae03426c1"
+hash = "965c18d51170348b50a50fbd0d744883ddd776821a51c3d88602e91482c82cb5"
 metafile = true
 
 [[files]]
@@ -854,7 +854,7 @@ metafile = true
 
 [[files]]
 file = "mods/dashpanels.pw.toml"
-hash = "0e0eddf4b55ca41e557a5dd0c13bf3c60be720ad5f2390bc4d4f31518c2a67ac"
+hash = "87b1c6c21291ef6475150df19a71ecd109794ca6f6db04cfe42f867530cb82a7"
 metafile = true
 
 [[files]]
@@ -1084,7 +1084,7 @@ metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "6c0fac550bb053ee2728144a28819835823dcc6d04ad7897750431fe55100e53"
+hash = "641f513bbe58485349455f994228ade6b95fddd25c0f644d55418df0f1d8e126"
 metafile = true
 
 [[files]]

@@ -2,12 +2,14 @@ name = "Create Stuff 'N Additions"
 filename = "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
 side = "both"
 
-[download]
-hash-format = "sha1"
-hash = "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c"
-mode = "metadata:curseforge"
-
 [update]
-[update.curseforge]
-file-id = 9968955
-project-id = 466792
+
+[download]
+hash-format = "sha512"
+hash = "a33283618a85bb39256d554de7ebae623ecf3c0024f949eb77f234378ec7ec5bedd573b33e55bb4a4ff9db718a2d3d24f179510d2063247087a98178b29c06b6"
+mode = "url"
+url = "https://cdn.modrinth.com/data/aq9qUUQG/versions/jsZVY2a0/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+
+[update.modrinth]
+mod-id = "aq9qUUQG"
+version = "jsZVY2a0"
